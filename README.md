@@ -70,12 +70,18 @@ As **Taps** são repositórios de terceiros que fornecem pacotes instaláveis (f
 
 # Instalação
 
-Para instalar os meus pacotes, siga os passos abaixo:
+O tap [lpsm-dev/tools](https://github.com/lpsm-dev/homebrew-tools) contém a [fórmula do Loli](formula/loli.rb). Com Homebrew instalado, confira a versão e a origem do binário antes de instalar.
 
-```bash
-brew tap lpsm-dev/tap
-brew install <FORMULA>
+```sh
+brew tap lpsm-dev/tools
+brew info lpsm-dev/tools/loli
+brew install lpsm-dev/tools/loli
+loli --help
 ```
+
+A fórmula foi gerada pelo GoReleaser e aponta para uma release histórica em `ci-monk/loli`. Se o download falhar, confira a URL da sua arquitetura e as [releases do projeto](https://github.com/lpsm-dev/loli/releases). Preserve a verificação do checksum.
+
+Para conferir apenas a sintaxe no clone, rode `ruby -c formula/loli.rb`. O resultado esperado é `Syntax OK`.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
@@ -87,7 +93,7 @@ Gostaria de contribuir? Isso é ótimo! Temos um guia de contribuição para te 
 
 # Versionamento
 
-Para verificar o histórico de mudanças do projeto, acesse o arquivo [**CHANGELOG.md**](CHANGELOG.md).
+Para verificar o histórico de mudanças do projeto, acesse o arquivo [histórico de commits](https://github.com/lpsm-dev/homebrew-tools/commits/main/).
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
