@@ -17,7 +17,7 @@ Espere `Syntax OK` e nenhuma ocorrência de espaços inválidos. O teste de sint
 
 Compare cada combinação de sistema e arquitetura com os artefatos publicados. Confira o nome do arquivo, o binário instalado e o SHA-256. Use `shasum -a 256 ARQUIVO` no macOS ou `sha256sum ARQUIVO` no Linux. Em caso de divergência, interrompa a instalação e verifique a origem.
 
-No PR, descreva a plataforma testada e o resultado de `brew info lpsm-dev/tools/loli`. Inclua a [instalação completa](README.md#instalação) apenas nas plataformas em que foi possível executá-la.
+No PR, descreva a plataforma testada. Em volumes que distinguem maiúsculas de minúsculas, o diretório `formula/` não corresponde a `Formula/`. Nesse caso, informe o resultado da validação com Ruby. Nos demais, inclua também o resultado de `brew info lpsm-dev/tools/loli` após adicionar o tap. Inclua a [instalação completa](README.md#instalação) apenas nas plataformas em que foi possível executá-la.
 
 ## Antes de abrir o PR
 

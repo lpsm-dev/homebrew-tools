@@ -70,7 +70,11 @@ As **Taps** são repositórios de terceiros que fornecem pacotes instaláveis (f
 
 # Instalação
 
-O tap [lpsm-dev/tools](https://github.com/lpsm-dev/homebrew-tools) contém a [fórmula do Loli](formula/loli.rb). Com Homebrew instalado, confira a versão e a origem do binário antes de instalar.
+O tap [lpsm-dev/tools](https://github.com/lpsm-dev/homebrew-tools) contém a [fórmula do Loli](formula/loli.rb).
+
+Use o exemplo abaixo apenas em volumes que tratam maiúsculas e minúsculas como equivalentes. O tap usa `formula/` e o Homebrew procura `Formula/`. Em volumes que distinguem as duas grafias, comuns no Linux, a fórmula pode não ser encontrada. Nesse caso, use a validação local com Ruby descrita abaixo.
+
+Confira a versão e a origem do binário antes de instalar.
 
 ```sh
 brew tap lpsm-dev/tools
