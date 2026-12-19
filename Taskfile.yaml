@@ -39,3 +39,12 @@ tasks:
         msg: yamllint {{.PATH_ERROR}}
     cmds:
       - yamllint --config-file={{.ROOT_DIR}}/.github/config/.yamllint.yaml .
+
+  check:
+    desc: Run pull request checks locally
+    cmds:
+      - git diff --check
+      - git diff --cached --check
+      - if [ "${GITHUB_EVENT_NAME:-}" = pull_request ]; then git diff --check HEAD^1 HEAD; fi
+      - actionlint .github/workflows/_task-check.yaml
+      - git ls-files -z '*.rb' '*.gemspec' Gemfile Rakefile | xargs -0 -n 1 ruby -c
