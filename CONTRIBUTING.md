@@ -13,7 +13,7 @@ git diff --check
 
 Espere `Syntax OK` e nenhuma ocorrência de espaços inválidos. O teste de sintaxe não baixa artefatos.
 
-Para executar `task check`, instale Task e actionlint. Para usar os [hooks locais](.lefthook/README.md), instale também Lefthook, Gitleaks, Python 3, Commitizen (`cz`) e yamllint. Preserve os hooks pessoais antes de executar `task hooks` uma vez por clone. Use `task staged` para verificar as alterações preparadas antes do commit.
+Para executar `task check`, instale Task, Python 3, Ruby e actionlint. Para usar os [hooks locais](.lefthook/README.md), instale também Lefthook, Gitleaks, Commitizen (`cz`) e yamllint. Preserve os hooks pessoais antes de executar `task hooks` uma vez por clone. Use `task staged` para verificar as alterações preparadas antes do commit.
 
 ## Conferência da release
 
