@@ -3,7 +3,6 @@
   "packages": [
     "direnv@2.35.0",
     "gitleaks@8.23.3",
-    "pre-commit@4.0.1",
     "yamllint@1.35.1"
   ],
   "shell": {

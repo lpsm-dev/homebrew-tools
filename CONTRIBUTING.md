@@ -11,7 +11,9 @@ ruby -c formula/loli.rb
 git diff --check
 ```
 
-Espere `Syntax OK` e nenhuma ocorrência de espaços inválidos. O teste de sintaxe não baixa artefatos. Se o clone incluir o fluxo de [hooks locais](https://github.com/lpsm-dev/homebrew-tools/pull/15), use `task hooks`, `task staged` e `task check` com Task, Lefthook, Gitleaks e actionlint.
+Espere `Syntax OK` e nenhuma ocorrência de espaços inválidos. O teste de sintaxe não baixa artefatos.
+
+Para executar `task check`, instale Task e actionlint. Para usar os [hooks locais](.lefthook/README.md), instale também Lefthook, Gitleaks, Python 3, Commitizen (`cz`) e yamllint. Preserve os hooks pessoais antes de executar `task hooks` uma vez por clone. Use `task staged` para verificar as alterações preparadas antes do commit.
 
 ## Conferência da release
 
