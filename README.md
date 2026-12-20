@@ -126,3 +126,9 @@ Feito com 💜 pelo **Time de DevOps** :wave: inspirado no [readme-md-generator]
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 <!-- END_DOCS -->
+
+## Publicação
+
+Execute [Manual - Release](.github/workflows/_release.yaml) na `main`. O fluxo calcula a versão pelos commits, cria a tag e publica as notas no GitHub Releases com o token temporário do repositório. O changelog vai para uma branch separada. A App abre o PR para revisão e o CI precisa passar antes do merge. Integre o PR anterior antes de publicar outra versão.
+
+O release do tap não altera fórmulas nem os checksums dos pacotes. Para validar a configuração sem publicar, use `task check` com Python 3 e actionlint.
