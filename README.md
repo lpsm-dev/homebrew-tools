@@ -81,6 +81,8 @@ brew install <FORMULA>
 
 # Contribuição
 
+Instale Task, Lefthook, Gitleaks, Ruby e actionlint. Execute `task hooks` uma vez por clone. Antes do commit, `task staged` verifica espaços em branco e segredos nas alterações preparadas. Antes do push, `task check` executa as verificações do projeto.
+
 Gostaria de contribuir? Isso é ótimo! Temos um guia de contribuição para te ajudar. Clique [aqui](CONTRIBUTING.md) para lê-lo.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
