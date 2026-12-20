@@ -70,18 +70,28 @@ As **Taps** são repositórios de terceiros que fornecem pacotes instaláveis (f
 
 # Instalação
 
-Para instalar os meus pacotes, siga os passos abaixo:
+O tap [lpsm-dev/tools](https://github.com/lpsm-dev/homebrew-tools) contém a [fórmula do Loli](formula/loli.rb).
 
-```bash
-brew tap lpsm-dev/tap
-brew install <FORMULA>
+Use o exemplo abaixo apenas em volumes que tratam maiúsculas e minúsculas como equivalentes. O tap usa `formula/` e o Homebrew procura `Formula/`. Em volumes que distinguem as duas grafias, comuns no Linux, a fórmula pode não ser encontrada. Nesse caso, use a validação local com Ruby descrita abaixo.
+
+Confira a versão e a origem do binário antes de instalar.
+
+```sh
+brew tap lpsm-dev/tools
+brew info lpsm-dev/tools/loli
+brew install lpsm-dev/tools/loli
+loli --help
 ```
+
+A fórmula foi gerada pelo GoReleaser e aponta para uma release histórica em `ci-monk/loli`. Se o download falhar, confira a URL da sua arquitetura e as [releases do projeto](https://github.com/lpsm-dev/loli/releases). Preserve a verificação do checksum.
+
+Para conferir apenas a sintaxe no clone, rode `ruby -c formula/loli.rb`. O resultado esperado é `Syntax OK`.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 # Contribuição
 
-Instale Task, Lefthook, Gitleaks, Ruby e actionlint. Execute `task hooks` uma vez por clone. Antes do commit, `task staged` verifica espaços em branco e segredos nas alterações preparadas. Antes do push, `task check` executa as verificações do projeto.
+Instale Task, Lefthook, Gitleaks, Ruby e actionlint. Para usar os [hooks locais](.lefthook/README.md), instale também Python 3, Commitizen (`cz`) e yamllint. Execute `task hooks` uma vez por clone. Antes do commit, `task staged` verifica espaços em branco e segredos nas alterações preparadas. Antes do push, `task check` executa as verificações do projeto.
 
 Gostaria de contribuir? Isso é ótimo! Temos um guia de contribuição para te ajudar. Clique [aqui](CONTRIBUTING.md) para lê-lo.
 
@@ -89,7 +99,7 @@ Gostaria de contribuir? Isso é ótimo! Temos um guia de contribuição para te 
 
 # Versionamento
 
-Para verificar o histórico de mudanças do projeto, acesse o arquivo [**CHANGELOG.md**](CHANGELOG.md).
+Para verificar o histórico de mudanças do projeto, acesse o arquivo [histórico de commits](https://github.com/lpsm-dev/homebrew-tools/commits/main/).
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
