@@ -7,12 +7,11 @@ This repository is a Homebrew tap. It installs tools that are not in the officia
 
 <!-- START_TABLE_OF_CONTENTS -->
 
-1\. [Homebrew tools](#homebrew-tools)<br>
-&nbsp;&nbsp;&nbsp;1\.1. [1. Install Loli](#1-install-loli)<br>
-&nbsp;&nbsp;&nbsp;1\.2. [2. What a tap is](#2-what-a-tap-is)<br>
-&nbsp;&nbsp;&nbsp;1\.3. [3. Develop](#3-develop)<br>
-&nbsp;&nbsp;&nbsp;1\.4. [4. Publish](#4-publish)<br>
-&nbsp;&nbsp;&nbsp;1\.5. [5. Documents](#5-documents)<br>
+[1. Install Loli](#1-install-loli)<br>
+[2. What a tap is](#2-what-a-tap-is)<br>
+[3. Develop](#3-develop)<br>
+[4. Publish](#4-publish)<br>
+[5. Documents](#5-documents)<br>
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
