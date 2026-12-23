@@ -83,7 +83,7 @@ brew install lpsm-dev/tools/loli
 loli --help
 ```
 
-A fórmula foi gerada pelo GoReleaser e aponta para uma release histórica em `ci-monk/loli`. Se o download falhar, confira a URL da sua arquitetura e as [releases do projeto](https://github.com/lpsm-dev/loli/releases). Preserve a verificação do checksum.
+A fórmula foi gerada pelo GoReleaser e aponta para a release `v1.15.0` em `lpsm-dev/loli`. Se o download falhar, confira a URL da sua arquitetura e as [releases do projeto](https://github.com/lpsm-dev/loli/releases). Preserve a verificação do checksum.
 
 Para conferir apenas a sintaxe no clone, rode `ruby -c formula/loli.rb`. O resultado esperado é `Syntax OK`.
 
