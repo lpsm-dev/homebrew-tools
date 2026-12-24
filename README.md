@@ -42,7 +42,7 @@ Homebrew is a package manager for macOS and Linux. A tap is a third-party reposi
 
 ## 3. Develop
 
-Install Task, Lefthook, Gitleaks, Ruby and actionlint. To use the [local hooks](.lefthook/README.md), also install Python 3 and yamllint. Run `task hooks` once per clone. Before the commit, `task staged` checks whitespace and secrets in the staged changes. Before the push, `task check` runs the project checks.
+Install Task, Lefthook, Gitleaks, Python 3, Ruby and actionlint. To use the [local hooks](.lefthook/README.md), also install yamllint. Run `task hooks` once per clone. Before the commit, `task staged` checks whitespace and secrets in the staged changes. Before the push, `task check` runs the project checks.
 
 Read the [contribution guide](CONTRIBUTING.md).
 
