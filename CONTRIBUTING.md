@@ -19,7 +19,7 @@ To run `task check`, install Task, Python 3, Ruby and actionlint. To use the [lo
 
 Compare each operating system and architecture pair with the published artifacts. Check the file name, the installed binary and the SHA-256. Use `shasum -a 256 FILE` on macOS or `sha256sum FILE` on Linux. If they differ, stop the install and verify the source.
 
-In the PR, name the platform you tested. On case-sensitive volumes, `formula/` does not match `Formula/`. In that case, report the Ruby validation result. On other volumes, also include the result of `brew info lpsm-dev/tools/loli` after adding the tap. Include the [full install](README.md#install) only on platforms where you could run it.
+In the PR, name the platform you tested. On case-sensitive volumes, `formula/` does not match `Formula/`. In that case, report the Ruby validation result. On other volumes, also include the result of `brew info lpsm-dev/tools/loli` after adding the tap. Include the [full install](README.md#1-install-loli) only on platforms where you could run it.
 
 ## Before opening the PR
 
