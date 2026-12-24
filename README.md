@@ -5,7 +5,7 @@
 
 This repository is a Homebrew tap. It installs tools that are not in the official Homebrew repository.
 
-[CI](https://github.com/lpsm-dev/homebrew-tools/actions/workflows/_task-check.yaml)
+[![CI](https://github.com/lpsm-dev/homebrew-tools/actions/workflows/_task-check.yaml/badge.svg)](https://github.com/lpsm-dev/homebrew-tools/actions/workflows/_task-check.yaml)
 
 <!-- START_TABLE_OF_CONTENTS -->
 
