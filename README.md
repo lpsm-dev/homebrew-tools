@@ -5,6 +5,8 @@
 
 This repository is a Homebrew tap. It installs tools that are not in the official Homebrew repository.
 
+[CI](https://github.com/lpsm-dev/homebrew-tools/actions/workflows/_task-check.yaml)
+
 <!-- START_TABLE_OF_CONTENTS -->
 
 [1. Install Loli](#1-install-loli)<br>
@@ -12,8 +14,6 @@ This repository is a Homebrew tap. It installs tools that are not in the officia
 [3. Develop](#3-develop)<br>
 [4. Publish](#4-publish)<br>
 [5. Documents](#5-documents)<br>
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 <!-- END_TABLE_OF_CONTENTS -->
 
